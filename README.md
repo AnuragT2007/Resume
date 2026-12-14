@@ -22,21 +22,6 @@ This is **my personal portfolio** website. It presents my work as a B.Tech Aeron
 
 ---
 
-## 🛠️ Editing the site
-Plain HTML, CSS and JavaScript — no build step.
-
-| File | What it controls |
-| --- | --- |
-| `index.html` | All page content |
-| `main.js` | Typed roles (`ROLES`), theme, tabs and animations |
-| `fluid.js` | Animated background |
-| `portfolio-snapshot.html` | Printable one-page snapshot |
-| `Anurag Resume.pdf` | The résumé linked from the Downloads section |
-
-To add a photo to the Project Halcyon card, save it as `halcyon.jpg` and follow the comment above that card in `index.html`.
-
----
-
 ## 📞 Contact
 - **Email**: thakur.07anurag@gmail.com  
 - **Phone**: +91 98825-38977  
